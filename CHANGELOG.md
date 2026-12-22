@@ -2,6 +2,47 @@
 
 What changed in each version of Privacy AI Assistant.
 
+## December 22, 2026
+
+**2.2.0**
+
+### New
+
+* Added a choice of local model server for the Local only setting, so questions can go to a model running on your own computer.
+* Added a shortcut for each instruction block with a slot: press Ctrl+Shift+Alt and its number in any app to send with that block.
+* Added a Chat button to Purge, so you can delete every chat, project and Chat instruction at once.
+* Added guides for Chat and inviting a helper to the Help page.
+* Added a Find local models button for Ollama and LM Studio, which tests a model before using it for Local only.
+* Added speaker labels that tell the other people on a call apart when you use Deepgram live transcription.
+* Added renaming of a speaker by clicking the label in the transcript.
+* Added a Continue button for answers that were cut off, which adds the rest to the same answer.
+* Added call notes in History: a summary, decisions, action items with owners and a follow-up email, which you can edit and export.
+* Added search by meaning to memory, so a search finds past lines that say the same thing in different words, after a one-time 91 MB download.
+* Added a Listen to option in audio settings that captures only one app's sound, such as your meeting app, instead of everything the device plays.
+
+### Improved
+
+* Changed Local only so it also covers Chat, regenerated answers and the AI included with your license, and never sends anything to a cloud provider.
+* Changed Purge to ask in a dialog that says exactly how much will be deleted.
+* Removed the "Prefer local" and "Manual" options from the AI settings, which never worked as described.
+* Changed the label under the message box to say when an answer will come from a model on your own computer.
+
+### Fixed
+
+* Fixed the microphone and system audio level meters staying at zero while the app was listening.
+* Fixed accented letters showing as garbled characters in release notes and the update prompt.
+* Fixed sites added to the browser extension's exclusion list not being saved, and the extension's on and off switch not working.
+* Fixed a change to the browser extension's excluded sites needing a restart to take effect.
+* Fixed the Purge button for everything not saying that it also deletes Chat and your profiles.
+* Fixed the number shown on an instruction block's slot doing nothing when its shortcut was pressed.
+* Fixed Local only always refusing questions, even with a local model running.
+* Fixed the guides on the Help page doing nothing when clicked.
+* Fixed screen reading returning only the window title for browsers, editors and most other apps.
+* Fixed screen reading pausing an app for a minute after one slow read.
+* Fixed fields labelled "API key" or "Security code" not being recognised as private when reading the screen.
+* Fixed VS Code being read as menus only, with no hint about how to let it be read.
+* Fixed screen reading still reading sites on your excluded list, such as your bank.
+
 ## November 25, 2026
 
 **2.1.2**
