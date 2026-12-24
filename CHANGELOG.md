@@ -4,6 +4,14 @@ What changed in each version of Privacy AI Assistant.
 
 ## December 23, 2026
 
+**2.3.1**
+
+### Improved
+
+* Changed automatic visuals so that only messages asking about structure, such as a workflow or an architecture, ask for one.
+
+## December 23, 2026
+
 **2.3.0**
 
 ### Improved
