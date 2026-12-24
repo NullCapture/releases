@@ -2,6 +2,31 @@
 
 What changed in each version of Privacy AI Assistant.
 
+## December 23, 2026
+
+**2.3.0**
+
+### Improved
+
+* Removed the daily spend limit, estimated costs and model prices, because the amounts could differ from what your AI provider charges.
+* Removed the pause in answers and in cloud transcription when the daily spend limit was reached; set a limit with your AI provider instead.
+
+### Fixed
+
+* Fixed the assistant sometimes no longer following a new answer, so it stayed hidden below until you scrolled.
+* Fixed no sign of a new answer when you had scrolled up: "jump to latest" now appears and says when an answer is arriving or has arrived.
+* Fixed the jump to latest shortcut not moving the view after you had scrolled up.
+* Fixed a failed update of the portable version reopening the app without saying that the update was not installed.
+* Fixed a failed update of the portable version sometimes leaving a mix of old and new files with no warning.
+* Fixed warnings raised while the app was starting, such as settings that could not be read, never being shown.
+* Fixed diagnostics exports including the contents of settings left over from another version of the app.
+* Fixed removing a provider not saying so when its saved key could not be deleted.
+* Fixed a window you hid from screen sharing sometimes staying hidden after the app closed.
+* Fixed the app saying a window was visible to screen sharing again when it was still hidden.
+* Fixed the app closing without a message when it could not start.
+* Fixed the assistant hiding itself from screen sharing after a 60 second reveal although hiding was turned off.
+* Fixed the assistant staying visible to screen sharing for up to a minute after hiding was turned on during a 60 second reveal.
+
 ## December 22, 2026
 
 **2.2.0**
